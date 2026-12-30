@@ -1,12 +1,12 @@
 # Maintainer: Damjan Georgievski <gdamjan@gmail.com>
 pkgname=runwasi-git
-pkgver=r1973.f140171
+pkgver=r1980.600f2cf
 pkgrel=1
 pkgdesc='Facilitates running Wasm / WASI workloads managed by containerd'
 arch=('x86_64')
 url="https://github.com/containerd/runwasi"
-license=('APACHE')
-depends=('glibc' 'libgcc' 'dbus' 'libseccomp')
+license=('Apache-2.0')
+depends=('glibc' 'libgcc' 'dbus' 'libseccomp' 'zstd' 'libstdc++')
 makedepends=('pkgconf' 'make' 'cargo' 'clang' 'libelf')
 options=('!lto' '!debug')
 source=("${pkgname}::git+https://github.com/containerd/runwasi.git")
