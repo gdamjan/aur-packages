@@ -10,6 +10,7 @@ pkgbase = runwasi-git
 	makedepends = cargo
 	makedepends = clang
 	makedepends = libelf
+	makedepends = protobuf
 	depends = glibc
 	depends = libgcc
 	depends = dbus
